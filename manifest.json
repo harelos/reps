@@ -1,0 +1,16 @@
+{
+  "name": "Repcurve — Log the Lift, Chase the Curve",
+  "short_name": "Repcurve",
+  "description": "The fastest lift logger on Android. Weight, reps, done — and a small trend curve on every exercise so you can see your number going up.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#121014",
+  "theme_color": "#121014",
+  "categories": ["health", "fitness"],
+  "icons": [
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
